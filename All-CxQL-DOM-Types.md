@@ -3,7 +3,7 @@
 3. <s>ArgumentRef</s>
 4. [ArrayCreateExpr](https://github.com/HappyY19/CxDOM-Types/wiki/ArrayCreateExpr)
 5. <s>ArrayElementRef</s>
-6. ArrayInitializer
+6. [ArrayInitializer](https://github.com/HappyY19/CxDOM-Types/wiki/ArrayInitializer)
 7. <s>AssemblyReference</s>
 8. AssignExpr
 9. AssignOperator
