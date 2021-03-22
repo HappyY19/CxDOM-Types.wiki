@@ -5,8 +5,8 @@
 5. <s>ArrayElementRef</s>
 6. [ArrayInitializer](https://github.com/HappyY19/CxDOM-Types/wiki/ArrayInitializer)
 7. <s>AssemblyReference</s>
-8. AssignExpr
-9. AssignOperator
+8. [AssignExpr](https://github.com/HappyY19/CxDOM-Types/wiki/AssignExpr)
+9. [AssignOperator](https://github.com/HappyY19/CxDOM-Types/wiki/AssignOperator)
 10. AssociativeArrayExpr
 11. <s>AssociativeArrayPropertyEntry</s>
 12. <s>AssociativeArrayRegularEntry</s>
